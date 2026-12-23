@@ -1,10 +1,6 @@
 <!-- Created by 11Hopem -->
 # 🚀 Daily Code Vault & Engineering Algorithms
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://11hopem.com)
-[![Created by 11Hopem](https://img.shields.io/badge/created%20by-11Hopem-orange.svg)](https://11hopem.com)
-
 A curated collection of production-grade computer science algorithms, distributed system design patterns, concurrency primitives, and engineering reference implementations in Python—paired with an automated file watcher and Git synchronization controller.
 
 ---
